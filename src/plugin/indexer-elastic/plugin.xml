@@ -41,12 +41,12 @@
     <library name="httpclient-4.5.14.jar"/>
     <library name="httpcore-4.4.12.jar"/>
     <library name="httpcore-nio-4.4.12.jar"/>
-    <library name="jackson-annotations-2.18.9.jar"/>
-    <library name="jackson-core-2.18.9.jar"/>
-    <library name="jackson-databind-2.18.9.jar"/>
-    <library name="jackson-dataformat-cbor-2.18.9.jar"/>
-    <library name="jackson-dataformat-smile-2.18.9.jar"/>
-    <library name="jackson-dataformat-yaml-2.18.9.jar"/>
+    <library name="jackson-annotations-2.18.12.jar"/>
+    <library name="jackson-core-2.18.12.jar"/>
+    <library name="jackson-databind-2.18.12.jar"/>
+    <library name="jackson-dataformat-cbor-2.18.12.jar"/>
+    <library name="jackson-dataformat-smile-2.18.12.jar"/>
+    <library name="jackson-dataformat-yaml-2.18.12.jar"/>
     <library name="jna-5.10.0.jar"/>
     <library name="joda-time-2.12.6.jar"/>
     <library name="jopt-simple-5.0.2.jar"/>
@@ -65,7 +65,7 @@
     <library name="lucene-spatial-extras-8.11.3.jar"/>
     <library name="lucene-spatial3d-8.11.3.jar"/>
     <library name="lucene-suggest-8.11.3.jar"/>
-    <library name="lz4-java-1.11.1.jar"/>
+    <library name="lz4-java-1.11.4.jar"/>
     <library name="mapper-extras-client-7.17.28.jar"/>
     <library name="parent-join-client-7.17.28.jar"/>
     <library name="rank-eval-client-7.17.28.jar"/>
