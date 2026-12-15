@@ -34,6 +34,7 @@
     <library name="jackson-dataformat-cbor-2.18.12.jar"/>
     <library name="jackson-dataformat-smile-2.18.12.jar"/>
     <library name="jackson-dataformat-yaml-2.18.12.jar"/>
+    <library name="jakarta.json-api-2.0.1.jar"/>
     <library name="jna-5.10.0.jar"/>
     <library name="joda-time-2.12.6.jar"/>
     <library name="jopt-simple-5.0.2.jar"/>
@@ -54,7 +55,10 @@
     <library name="lucene-suggest-8.11.3.jar"/>
     <library name="lz4-java-1.11.4.jar"/>
     <library name="mapper-extras-client-7.17.28.jar"/>
+    <library name="opentelemetry-api-1.29.0.jar"/>
+    <library name="opentelemetry-context-1.29.0.jar"/>
     <library name="parent-join-client-7.17.28.jar"/>
+    <library name="parsson-1.0.5.jar"/>
     <library name="rank-eval-client-7.17.28.jar"/>
     <library name="s2-geometry-library-java-1.0.0.jar"/>
     <library name="snakeyaml-2.3.jar"/>
