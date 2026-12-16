@@ -36,15 +36,23 @@
   </publications>
 
   <dependencies>
-    <dependency org="org.elasticsearch.client" name="elasticsearch-rest-high-level-client" rev="7.17.28">
-      <!-- Nutch core supplies Log4j 2.25.5 -->
+
+    <dependency org="org.testcontainers" name="testcontainers-elasticsearch" rev="2.0.3" conf="test->default"/>
+    <dependency org="co.elastic.clients" name="elasticsearch-java" rev="8.16.7">
+      <!-- 8.16.7 has no matching low-level rest-client artifact. -->
+      <exclude org="org.elasticsearch.client" module="elasticsearch-rest-client"/>
       <exclude org="org.apache.logging.log4j" module="*"/>
-      <!-- Substitute at.yawk.lz4 to avoid CVE-2025-12183, per GitHub advisor recommendation.
-            https://github.com/advisories/GHSA-vqf4-7m7x-wgfc -->
-      <exclude org="org.lz4" module="lz4-java"/>
+    </dependency>
+    <dependency org="org.elasticsearch.client" name="elasticsearch-rest-client" rev="8.16.6">
+      <exclude org="org.apache.logging.log4j" module="*"/>
     </dependency>
     <!-- Add the at.yawk.lz4 dependency to replace the excluded lz4-java -->
     <dependency org="at.yawk.lz4" name="lz4-java" rev="1.11.4"/>
+
+    <!-- Fix CVE-2026-118259 and keep OpenTelemetry dependencies aligned. -->
+    <dependency org="io.opentelemetry" name="opentelemetry-api" rev="1.67.0" force="true"/>
+    <dependency org="io.opentelemetry" name="opentelemetry-context" rev="1.67.0" force="true"/>
+    <dependency org="io.opentelemetry" name="opentelemetry-common" rev="1.67.0" force="true"/>
 
     <!-- Force Jackson dependencies to use newer, patched versions. -->
     <dependency org="com.fasterxml.jackson.core" name="jackson-annotations" rev="2.18.12" force="true"/>
