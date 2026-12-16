@@ -49,6 +49,11 @@
     <!-- Add the at.yawk.lz4 dependency to replace the excluded lz4-java -->
     <dependency org="at.yawk.lz4" name="lz4-java" rev="1.11.4"/>
 
+    <!-- Fix CVE-2026-118259 and keep OpenTelemetry dependencies aligned. -->
+    <dependency org="io.opentelemetry" name="opentelemetry-api" rev="1.67.0" force="true"/>
+    <dependency org="io.opentelemetry" name="opentelemetry-context" rev="1.67.0" force="true"/>
+    <dependency org="io.opentelemetry" name="opentelemetry-common" rev="1.67.0" force="true"/>
+
     <!-- Force Jackson dependencies to use newer, patched versions. -->
     <dependency org="com.fasterxml.jackson.core" name="jackson-annotations" rev="2.18.12" force="true"/>
     <dependency org="com.fasterxml.jackson.core" name="jackson-core" rev="2.18.12" force="true"/>

@@ -55,8 +55,9 @@
     <library name="lucene-suggest-8.11.3.jar"/>
     <library name="lz4-java-1.11.4.jar"/>
     <library name="mapper-extras-client-7.17.28.jar"/>
-    <library name="opentelemetry-api-1.29.0.jar"/>
-    <library name="opentelemetry-context-1.29.0.jar"/>
+    <library name="opentelemetry-api-1.67.0.jar"/>
+    <library name="opentelemetry-common-1.67.0.jar"/>
+    <library name="opentelemetry-context-1.67.0.jar"/>
     <library name="parent-join-client-7.17.28.jar"/>
     <library name="parsson-1.0.5.jar"/>
     <library name="rank-eval-client-7.17.28.jar"/>
